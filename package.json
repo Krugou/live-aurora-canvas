@@ -1,0 +1,18 @@
+{
+  "name": "live-aurora-canvas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "fflate": "^0.8.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

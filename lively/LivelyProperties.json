@@ -1,0 +1,39 @@
+{
+  "latitude": {
+    "type": "textbox",
+    "text": "Latitude (-90 to 90)",
+    "value": "69.65"
+  },
+  "longitude": {
+    "type": "textbox",
+    "text": "Longitude (-180 to 180)",
+    "value": "18.96"
+  },
+  "ribbonIntensity": {
+    "type": "slider",
+    "text": "Ribbon intensity",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 60
+  },
+  "animationSpeed": {
+    "type": "slider",
+    "text": "Animation speed",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 40
+  },
+  "telemetry": {
+    "type": "checkbox",
+    "text": "Show telemetry readout",
+    "value": true
+  },
+  "palette": {
+    "type": "dropdown",
+    "text": "Color palette",
+    "value": 0,
+    "items": ["Classic green / teal", "Violet / magenta", "Monochrome"]
+  }
+}

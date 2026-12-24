@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050608" />
+    <meta name="description" content="Northern lights wallpaper driven by live NOAA space weather and local cloud cover." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%2345e0a0' stroke-width='2.5' stroke-linecap='round'%3E%3Crect width='32' height='32' rx='7' fill='%23050608' stroke='none'/%3E%3Cpath d='M5 20c5-8 8 2 13-5s6-4 9-7'/%3E%3C/svg%3E" />
+    <title>Live Aurora Canvas</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #050608;
+      }
+
+      #sky {
+        position: fixed;
+        inset: 0;
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+
+      /* Only when WebGL2 is unavailable: a still, dim glow. */
+      .no-webgl #sky {
+        background: radial-gradient(90vw 30vh at 50% 28vh, #0c2a22, transparent);
+      }
+
+      /* Bottom right, clear of the taskbar and of desktop icons on the left. */
+      #telemetry {
+        position: fixed;
+        right: max(24px, env(safe-area-inset-right));
+        bottom: 68px;
+        max-width: calc(100vw - 48px);
+        margin: 0;
+        color: #c3d0d4;
+        font: 11px/1.6 "Cascadia Mono", Consolas, ui-monospace, Menlo, monospace;
+        letter-spacing: 0.08em;
+        text-align: right;
+        opacity: 0.3;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      #telemetry[hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <p id="telemetry" hidden></p>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
